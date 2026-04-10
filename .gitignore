@@ -1,0 +1,54 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# =========================
+# Node / Frontend
+# =========================
+node_modules/
+.next/
+*.tsbuildinfo
+
+# =========================
+#  Environment Files
+# =========================
+.env
+.env.local
+.env.development.local
+!.env.example
+!.env.local.example
+
+# =========================
+#  Docker / App Data
+# =========================
+uploads/
+
+# =========================
+#  OS Files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+#  IDE / Editor
+# =========================
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+
+# =========================
+#  Logs
+# =========================
+*.log
+celerybeat-schedule
+celerybeat.pid
